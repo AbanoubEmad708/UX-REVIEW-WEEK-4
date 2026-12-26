@@ -1,0 +1,48 @@
+@media(min-width:500px) {
+    .menu-bar {
+        display: inherit;
+    }
+
+    #bars {
+        display: inherit;
+    }
+
+    #subscribe,
+    #menu {
+        display: none;
+    }
+
+    .list li,
+    .fa-star {
+        display: none;
+    }
+
+    .small-container {
+        width: 90%;
+    }
+}
+
+@media(min-width:1200px) {
+    .menu-bar {
+        display: none;
+    }
+
+    #menu,
+    #bars {
+        display: none;
+    }
+
+    #subscribe {
+        display: inherit;
+    }
+
+    .list li,
+    .fa-solid,
+    .fa-star {
+        display: inherit;
+    }
+
+    .small-container {
+        width: 80%;
+    }
+}
